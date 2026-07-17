@@ -19,5 +19,5 @@ After switching, I realized tmux had been solving fewer problems for me than I t
 
 [shpool]: https://github.com/shell-pool/shpool
 [zmx]: https://github.com/neurosnap/zmx
-[libghostty-vt]: https://github.com/ghostty-org/libghostty-vt
+[libghostty-vt]: https://github.com/ghostty-org/ghostty
 [here]: https://github.com/en9inerd/zmx-scripts
