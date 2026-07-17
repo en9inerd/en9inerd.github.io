@@ -4,7 +4,7 @@ path = "projects"
 
 [extra]
 no_page_info = true
-repo_names = ["telekit", "postpal", "shhh", "rig", "gitreal", "j2z", "tgeraser", "SimAn"]
+repo_names = ["gitreal", "j2z", "postpal", "rig", "shhh", "SimAn", "telekit", "tgeraser", "zmx-scripts"]
 +++
 
 {{ projects() }}
