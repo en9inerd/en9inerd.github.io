@@ -6,6 +6,8 @@ date = 2026-07-13T10:21:00-04:00
 tags = ["terminal", "tmux", "productivity"]
 +++
 
+[[ zmx-scripts ]](https://github.com/en9inerd/zmx-scripts)
+
 Until recently, I'd been using tmux for almost two years, and I couldn't imagine my dev workflow without it. But over time I started running into problems with how tmux handled some escape sequences, and I got more and more annoyed by scrolling and rendering issues in various TUI applications. In practice, tmux sits between terminal applications and the terminal emulator, adding an extra rendering layer. On top of that, some Ghostty features simply don't work through tmux, so I can't fully take advantage of what the terminal has to offer.
 <!--more-->
 
