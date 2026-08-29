@@ -15,7 +15,7 @@ type = "Person"
 
 Hello, I'm Vladimir, a Software Engineer with a passion for software development and data processing automation. My expertise lies in JavaScript/TypeScript, Node.js, Python, Go, and C programming. At the moment, I specialize in building and maintaining web applications using frameworks like Angular, NestJS, Express.js, and FastAPI. Find more information about my skills and experience in my [Curriculum Vitae](@/pages/cv.md).
 
-<p style="text-align: center;">{{ github_avatar(size=200) }}</p>
+<p style="text-align: center;">{{<github_avatar config size={200} />}}</p>
 
 In my spare time, I build small automation tools and self-hosted services, and I also enjoy bot development for the Telegram platform. When I'm not immersed in the tech world, I enjoy hiking and playing video games, particularly colony simulators like RimWorld and Space Haven.
 
@@ -23,4 +23,4 @@ In my spare time, I build small automation tools and self-hosted services, and I
 
 Feel free to connect with me via email, LinkedIn, or using [contact form](#contact) below.
 
-{{ contact_form() }}
+{{<contact_form config />}}
