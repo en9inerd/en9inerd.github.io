@@ -8,7 +8,7 @@
   end_date:
 
 - name: PostPal
-  desc: Bot that syncs Telegram channel posts to a Zola static blog, with support for edits, albums, and media downloads. Integrates with GitHub via go-git for automated commit and push; deployed with Docker.
+  desc: Bot that syncs Telegram channel posts to a Zola static blog, with support for edits, albums, and media downloads. Integrates with GitHub via go-git for automated commit and push.
   technologies: [Go, MTProto, TeleKit]
   link:
     text: GitHub Repo

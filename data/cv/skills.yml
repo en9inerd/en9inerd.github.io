@@ -2,7 +2,7 @@
   tools: [JavaScript/TypeScript, Python, Go, C, Bash]
 
 - type: Frameworks
-  tools: [Angular, NestJS, LoopBack, Express.js, FastAPI, Django]
+  tools: [Angular, NestJS, Fastify, Express.js, LoopBack, FastAPI, Django]
 
 - type: Databases & Caching
   tools: [MongoDB, PostgreSQL/Redshift, MySQL, Redis, SQLite]
