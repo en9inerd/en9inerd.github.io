@@ -6,7 +6,7 @@ date = 2026-12-12T19:34:00-05:00
 tags = ["terminal", "productivity", "macos", "tmux"]
 +++
 
-[[ gws ]](https://github.com/en9inerd/gws)
+<a href="https://github.com/en9inerd/gws">\[ gws \]</a>
 
 I've been waiting for [Ghostty] to introduce persistent sessions attached to individual panes and tabs, but right now I doubt that will happen anytime soon. There have been several discussions about this with Mitchell and other users and developers. I initially thought [zmx-scripts] would be a good enough temporary solution until the developers added native support.
 
